@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deployment Book Cover</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="scene">
+      <section class="book" aria-label="Deployment book cover illustration">
+        <article class="page page-left">
+          <div class="page-content">
+            <p class="eyebrow">Deployment Manual</p>
+            <h1>From Plan to Release</h1>
+            <p class="lead">
+              A deployment journey that opens like a real book, moving from left to right
+              through preparation, delivery, and confidence.
+            </p>
+            <ul class="bullet-list">
+              <li>Architecture aligned with the release.</li>
+              <li>Checks that keep the rollout steady.</li>
+              <li>Signals that guide the final handoff.</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="spine" aria-hidden="true">
+          <span>DEPLOY</span>
+        </div>
+
+        <article class="page page-right">
+          <div class="page-content">
+            <p class="eyebrow">Release Day</p>
+            <h2>The story unfolds across the spread.</h2>
+            <div class="timeline">
+              <div class="step">
+                <strong>01</strong>
+                <span>Prepare</span>
+              </div>
+              <div class="step">
+                <strong>02</strong>
+                <span>Release</span>
+              </div>
+              <div class="step">
+                <strong>03</strong>
+                <span>Observe</span>
+              </div>
+            </div>
+
+            <button id="toggleButton" type="button">Reveal the deployment flow</button>
+
+            <div id="detailPanel" class="detail-panel hidden" aria-live="polite">
+              <p>
+                Each chapter of the rollout moves forward with intent: validate, release,
+                monitor, and refine.
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

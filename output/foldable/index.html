@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foldable Frontend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="panel-card" aria-labelledby="panel-title">
+        <button
+          id="toggleButton"
+          class="panel-toggle"
+          aria-expanded="false"
+          aria-controls="panelContent"
+          type="button"
+        >
+          <span class="toggle-label">Open the folded experience</span>
+          <span class="toggle-icon" aria-hidden="true">⌄</span>
+        </button>
+
+        <div id="panelContent" class="panel-content" hidden>
+          <div class="content-stack">
+            <div class="content-block">
+              <p class="eyebrow">Interactive concept</p>
+              <h1 id="panel-title">A foldable interface that reveals its story</h1>
+            </div>
+
+            <div class="content-block">
+              <p>
+                This lightweight experience folds open to reveal a compact narrative,
+                giving the page a tactile, physical feel without relying on a framework.
+              </p>
+            </div>
+
+            <div class="content-block feature-grid">
+              <article>
+                <h2>Layered</h2>
+                <p>Panels sit on top of one another with depth and motion.</p>
+              </article>
+              <article>
+                <h2>Responsive</h2>
+                <p>The layout adapts smoothly for smaller screens.</p>
+              </article>
+              <article>
+                <h2>Accessible</h2>
+                <p>The control remains usable with keyboard and assistive tech.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
